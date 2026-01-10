@@ -1,6 +1,6 @@
-package otus.task;
+package otus.task.dto;
 
-import otus.task.animal.Color;
+import otus.task.data.animal.Color;
 
 public abstract class Animal {
 

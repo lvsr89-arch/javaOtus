@@ -1,6 +1,6 @@
-package otus.task.birds;
+package otus.task.data.animal.birds;
 
-import otus.task.Animal;
+import otus.task.dto.Animal;
 
 public class Duck extends Animal implements Flying {
     @Override

@@ -1,8 +1,13 @@
 package otus.task;
 
-import otus.task.animal.Color;
+import otus.task.dao.AnimalTable;
+import otus.task.data.animal.Color;
+import otus.task.data.Command;
+import otus.task.dto.Animal;
 import otus.task.factory.AnimalFactory;
 import otus.task.factory.AnimalType;
+import otus.task.utils.ConnectionManager;
+
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Scanner;
@@ -12,6 +17,7 @@ public class AnimalApp {
     public static void main(String[] args) {
         List<Animal> animals = new ArrayList<>();
         AnimalFactory animalFactory = new AnimalFactory();
+        AnimalTable animalTable = new AnimalTable();
 
         Scanner scanner = new Scanner(System.in);
         Command currentCommand = null;
@@ -53,6 +59,13 @@ public class AnimalApp {
 
                 animals.add(animal);
                 animal.say();
+
+            } else if (currentCommand == Command.TEST) {
+
+                List<Animal> animals2 = animalTable.findAll();
+                ConnectionManager.getInstance().close();
+                System.out.println(animals2.toString());
+
             }
         }
     }

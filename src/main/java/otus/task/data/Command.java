@@ -1,12 +1,12 @@
-package otus.task;
-
+package otus.task.data;
 import java.util.ArrayList;
 import java.util.List;
 
 public enum Command {
     ADD,
     LIST,
-    EXIT;
+    EXIT,
+    TEST;
 
     public static List<String> NAMES = collectNames();
 
