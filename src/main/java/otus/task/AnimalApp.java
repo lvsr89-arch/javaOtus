@@ -6,7 +6,7 @@ import otus.task.data.Command;
 import otus.task.dto.Animal;
 import otus.task.factory.AnimalFactory;
 import otus.task.factory.AnimalType;
-import otus.task.utils.ConnectionManager;
+
 
 import java.util.List;
 import java.util.Scanner;
