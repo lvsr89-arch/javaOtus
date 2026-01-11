@@ -1,34 +1,29 @@
 package otus.task.data;
 import java.util.ArrayList;
+import java.util.Arrays;
 import java.util.List;
 
 public enum Command {
-    ADD,
-    LIST,
-    EXIT,
-    TEST;
+    ADD, LIST, EDIT, EXIT;
 
-    public static List<String> NAMES = collectNames();
+    public static final List<String> NAMES = collectNames();
 
     private static List<String> collectNames() {
         List<String> result = new ArrayList<>();
         for (Command command : Command.values()) {
-            result.add(command.name());
+            result.add(command.toString());
         }
         return result;
     }
 
-    public static boolean doesNotContain(String value){
-        if (value == null) {
-            return true;
-        }
-        return !NAMES.contains(value.toUpperCase().trim());
+    public static boolean doesNotContain(String value) {
+        if (value == null) return true;
+        String upperValue = value.toUpperCase();
+        return Arrays.stream(values())
+                .noneMatch(cmd -> cmd.name().equals(upperValue));
     }
 
-    public static Command fromString(String value){
-        if (value == null) {
-            return null;
-        }
-        return Command.valueOf(value.toUpperCase().trim());
+    public static Command fromString(String value) {
+        return Command.valueOf(value.toUpperCase());
     }
 }

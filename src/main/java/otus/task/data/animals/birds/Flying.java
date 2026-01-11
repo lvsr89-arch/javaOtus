@@ -1,4 +1,4 @@
-package otus.task.data.animal.birds;
+package otus.task.data.animals.birds;
 
 public interface Flying {
 

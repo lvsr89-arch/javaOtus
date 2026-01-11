@@ -1,4 +1,4 @@
-package otus.task.data.animal;
+package otus.task.data.animals;
 
 import java.util.ArrayList;
 import java.util.List;
