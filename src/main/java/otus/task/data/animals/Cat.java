@@ -1,6 +1,6 @@
-package otus.task.animal;
+package otus.task.data.animals;
 
-import otus.task.Animal;
+import otus.task.dto.Animal;
 
 public class Cat extends Animal {
     @Override

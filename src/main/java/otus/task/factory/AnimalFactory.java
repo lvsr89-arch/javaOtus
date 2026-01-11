@@ -1,9 +1,9 @@
 package otus.task.factory;
 
-import otus.task.Animal;
-import otus.task.animal.Cat;
-import otus.task.animal.Dog;
-import otus.task.birds.Duck;
+import otus.task.dto.Animal;
+import otus.task.data.animals.Cat;
+import otus.task.data.animals.Dog;
+import otus.task.data.animals.birds.Duck;
 
 public class AnimalFactory {
 
